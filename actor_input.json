@@ -1,0 +1,12 @@
+{
+  "totalResults": 2000,
+  "countOnly": false,
+  "dontSaveProgress": false,
+  "hasEmail": false,
+  "hasPhone": false,
+  "personLocationCountryIncludes": [
+    "United States"
+  ],
+  "resetProgress": false,
+  "includeTitleVariants": true
+}

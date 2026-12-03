@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block content %}
+<div class="cards" id="cards"></div><div class="panel mt-3"><div id="reason" class="alert alert-warning d-none"></div>
+<button class="btn btn-success" data-a="harvest">Harvest Now (continuous)</button>
+<button class="btn btn-dark" data-a="start">Start Automation</button> <button class="btn btn-outline-dark" data-a="pause">Pause</button>
+<button class="btn btn-outline-dark" data-a="resume">Resume</button> <button class="btn btn-outline-danger" data-a="stop">Stop</button>
+<button class="btn btn-warning" data-a="run">Run Once</button> <button class="btn btn-outline-secondary" data-a="reset">Reset title-group progress</button> <button class="btn btn-light" id="refresh">Refresh</button>
+<p class="text-muted small mt-3 mb-0">The harvester runs the Actor back-to-back, rotating job-title groups, and keeps going until your Apify credits / usage limit run out, every group is exhausted, the lead cap is reached, or you pause/stop it. Rate limits (429) are waited out automatically.</p></div>
+<div class="panel p-0 table-responsive mt-3"><h6 class="p-3 pb-0">Title groups</h6><table class="table mb-0"><thead><tr><th>Group</th><th>Runs</th><th>New leads</th><th>Status</th></tr></thead><tbody id="segs"></tbody></table></div>
+{% endblock %}

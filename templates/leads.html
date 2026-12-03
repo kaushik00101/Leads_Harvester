@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block content %}
+<div class="panel filters"><input id="q" class="form-control" placeholder="Search name, title, company, email, location">
+<input id="company" class="form-control" placeholder="Company (exact)"><input id="industry" class="form-control" placeholder="Industry">
+<button id="go" class="btn btn-warning">Search</button><a id="expAll" class="btn btn-outline-dark">Export filtered CSV</a><a id="expSel" class="btn btn-outline-dark">Export selected</a></div>
+<div class="panel p-0 table-responsive"><table class="table table-hover mb-0"><thead><tr><th><input type="checkbox" id="all"></th>
+<th data-s="full_name">Name</th><th data-s="job_title">Job Title</th><th data-s="company">Company</th><th data-s="business_email">Business Email</th><th data-s="business_phone">Business Phone</th>
+<th data-s="location">Location</th><th data-s="industry">Industry</th><th data-s="source">Source</th><th data-s="collected_at">Date Collected</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="d-flex justify-content-between align-items-center mt-2"><span id="count" class="text-muted"></span><div><button id="prev" class="btn btn-sm btn-outline-dark">‹ Prev</button> <span id="pg"></span> <button id="next" class="btn btn-sm btn-outline-dark">Next ›</button></div></div>
+{% endblock %}

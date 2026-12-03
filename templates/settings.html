@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% block content %}
+<div class="panel" style="max-width:820px"><div id="info" class="small text-muted mb-3"></div>
+<h6>Harvester</h6>
+<div class="row g-2 mb-3">
+<div class="col-md-3"><label class="form-label small">Delay between runs (sec)</label><input id="hd" type="number" min="0" class="form-control"></div>
+<div class="col-md-3"><label class="form-label small">Empty runs before a title group is skipped</label><input id="he" type="number" min="1" class="form-control"></div>
+<div class="col-md-3"><label class="form-label small">Max total leads (0 = unlimited)</label><input id="hm" type="number" min="0" class="form-control"></div>
+<div class="col-md-3"><label class="form-label small">Max consecutive failures</label><input id="hf" type="number" min="1" class="form-control"></div></div>
+<label class="form-label">Re-check / restart interval (minutes, min 5) - the harvester loops by itself; this only restarts it if it ended</label><input id="iv" type="number" min="5" class="form-control mb-3">
+<label class="form-label">Base Actor input (JSON) - filters applied to every run</label><textarea id="inp" rows="8" class="form-control mb-3 font-monospace"></textarea>
+<label class="form-label">Job-title groups (JSON list). Each run uses the next group. Leave empty to use the built-in <code>segments.json</code></label><textarea id="seg" rows="8" class="form-control mb-3 font-monospace" placeholder='[{"name":"CTOs","personTitleIncludes":["CTO","Chief Technology Officer"]}]'></textarea>
+<label class="form-label">Countries to cycle (comma separated, optional - leave empty to use the country in Base input)</label><input id="cty" class="form-control mb-3" placeholder="United States, United Kingdom, Canada, India">
+<button id="save" class="btn btn-warning">Save</button> <span id="msg" class="ms-2"></span>
+<p class="small text-muted mt-3 mb-0">API token and Actor ID are read from <code>.env</code> (never shown here). Restart after editing .env.</p></div>
+{% endblock %}

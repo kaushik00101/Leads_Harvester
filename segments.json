@@ -1,0 +1,214 @@
+[
+  {
+    "name": "Founders & Owners",
+    "personTitleIncludes": [
+      "Founder",
+      "Co-Founder",
+      "Owner",
+      "Co-Owner",
+      "Proprietor"
+    ]
+  },
+  {
+    "name": "President / MD",
+    "personTitleIncludes": [
+      "President",
+      "Managing Director",
+      "General Manager",
+      "Managing Partner",
+      "Partner"
+    ]
+  },
+  {
+    "name": "CEO",
+    "personTitleIncludes": [
+      "CEO",
+      "Chief Executive Officer"
+    ]
+  },
+  {
+    "name": "CTO / CIO / Tech execs",
+    "personTitleIncludes": [
+      "CTO",
+      "Chief Technology Officer",
+      "CIO",
+      "Chief Information Officer",
+      "VP Technology"
+    ]
+  },
+  {
+    "name": "CFO / Finance execs",
+    "personTitleIncludes": [
+      "CFO",
+      "Chief Financial Officer",
+      "VP Finance",
+      "Controller",
+      "Treasurer"
+    ]
+  },
+  {
+    "name": "COO / Operations execs",
+    "personTitleIncludes": [
+      "COO",
+      "Chief Operating Officer",
+      "VP Operations",
+      "Head of Operations"
+    ]
+  },
+  {
+    "name": "CMO / Marketing execs",
+    "personTitleIncludes": [
+      "CMO",
+      "Chief Marketing Officer",
+      "VP Marketing",
+      "Head of Marketing"
+    ]
+  },
+  {
+    "name": "Sales leadership",
+    "personTitleIncludes": [
+      "VP Sales",
+      "Vice President of Sales",
+      "Chief Revenue Officer",
+      "Head of Sales",
+      "Sales Director"
+    ]
+  },
+  {
+    "name": "Engineering leadership",
+    "personTitleIncludes": [
+      "VP Engineering",
+      "Director of Engineering",
+      "Head of Engineering",
+      "Engineering Manager"
+    ]
+  },
+  {
+    "name": "Product",
+    "personTitleIncludes": [
+      "Chief Product Officer",
+      "VP Product",
+      "Director of Product",
+      "Product Manager",
+      "Head of Product"
+    ]
+  },
+  {
+    "name": "HR / People",
+    "personTitleIncludes": [
+      "CHRO",
+      "VP Human Resources",
+      "HR Director",
+      "HR Manager",
+      "Head of People",
+      "Talent Acquisition Manager"
+    ]
+  },
+  {
+    "name": "Marketing managers",
+    "personTitleIncludes": [
+      "Marketing Director",
+      "Marketing Manager",
+      "Digital Marketing Manager",
+      "Content Marketing Manager",
+      "Brand Manager"
+    ]
+  },
+  {
+    "name": "Sales managers & reps",
+    "personTitleIncludes": [
+      "Sales Manager",
+      "Account Executive",
+      "Account Manager",
+      "Business Development Manager",
+      "Sales Representative"
+    ]
+  },
+  {
+    "name": "IT",
+    "personTitleIncludes": [
+      "IT Director",
+      "IT Manager",
+      "Head of IT",
+      "Systems Administrator",
+      "Network Administrator"
+    ]
+  },
+  {
+    "name": "Software / Data",
+    "personTitleIncludes": [
+      "Software Engineer",
+      "Senior Software Engineer",
+      "Developer",
+      "Data Scientist",
+      "Data Engineer"
+    ]
+  },
+  {
+    "name": "Operations managers",
+    "personTitleIncludes": [
+      "Operations Manager",
+      "Operations Director",
+      "Project Manager",
+      "Program Manager",
+      "Supply Chain Manager"
+    ]
+  },
+  {
+    "name": "Finance & accounting",
+    "personTitleIncludes": [
+      "Finance Manager",
+      "Finance Director",
+      "Accountant",
+      "Accounting Manager",
+      "Financial Analyst"
+    ]
+  },
+  {
+    "name": "Procurement / Purchasing",
+    "personTitleIncludes": [
+      "Procurement Manager",
+      "Purchasing Manager",
+      "Head of Procurement",
+      "Buyer",
+      "Sourcing Manager"
+    ]
+  },
+  {
+    "name": "Customer success / Support",
+    "personTitleIncludes": [
+      "Customer Success Manager",
+      "Head of Customer Success",
+      "Customer Support Manager",
+      "Director of Customer Service"
+    ]
+  },
+  {
+    "name": "Legal / Compliance",
+    "personTitleIncludes": [
+      "General Counsel",
+      "Legal Counsel",
+      "Compliance Manager",
+      "Chief Legal Officer"
+    ]
+  },
+  {
+    "name": "Consultants & Directors",
+    "personTitleIncludes": [
+      "Consultant",
+      "Senior Consultant",
+      "Director",
+      "Senior Director",
+      "Vice President"
+    ]
+  },
+  {
+    "name": "Managers (general)",
+    "personTitleIncludes": [
+      "Manager",
+      "Senior Manager",
+      "Team Lead",
+      "Head of Department"
+    ]
+  }
+]
